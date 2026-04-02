@@ -1,0 +1,92 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f6f9;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #0b3c5d; /* deep Tshwane blue */
+    padding: 15px;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #7bc043; /* Tshwane green */
+}
+
+/* CONTAINER */
+.container {
+    padding: 30px;
+}
+
+/* CARDS */
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    border-left: 5px solid #0b3c5d;
+}
+
+/* HEADINGS */
+h1 {
+    color: #0b3c5d;
+}
+
+h2, h3 {
+    color: #1f2d3d;
+}
+
+/* BUTTONS */
+button, .btn {
+    background: #7bc043; /* Tshwane green */
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+button:hover, .btn:hover {
+    background: #66a832;
+}
+
+/* INPUTS */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* SUCCESS MESSAGE */
+.success {
+    color: #2e7d32;
+    font-weight: bold;
+}
+
+/* ISSUE ITEM */
+.issue {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.issue:last-child {
+    border-bottom: none;
+}

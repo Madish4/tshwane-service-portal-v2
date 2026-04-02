@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>Report an Issue</h1>
+
+<div class="card">
+    <form method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+
+        <label>Issue Type</label>
+        <input type="text" name="issue_type" required>
+
+        <label>Description</label>
+        <textarea name="description" required></textarea>
+
+        <label>Upload Image</label>
+        <input type="file" name="image">
+
+        <button type="submit">Submit</button>
+    </form>
+
+    {% if success %}
+        <p class="success">✔ Issue submitted successfully</p>
+    {% endif %}
+</div>
+{% endblock %}

@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>City of Tshwane Service Portal</h1>
+
+<div class="card">
+    <h2>Welcome 👋</h2>
+    <p>
+        Report municipal issues such as potholes, electricity faults, water leaks,
+        and service delivery problems.
+    </p>
+</div>
+
+<div class="card">
+    <h3>Quick Actions</h3>
+    <a href="{% url 'report' %}" class="btn">📢 Report Issue</a>
+    <a href="{% url 'track' %}" class="btn">📍 Track Issues</a>
+</div>
+{% endblock %}

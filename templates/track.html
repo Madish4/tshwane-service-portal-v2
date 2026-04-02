@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>Track Issues</h1>
+
+<div class="card">
+    {% for issue in issues %}
+        <div class="issue">
+            <h3> {{ issue.issue_type }}</h3>
+            <p>{{ issue.description }}</p>
+
+            {% if issue.image %}
+                <img src="{{ issue.image.url }}" width="200">
+            {% endif %}
+
+            <p>
+                Status:
+                {% if issue.status == 'pending' %}
+                    🟡 Pending
+                {% elif issue.status == 'in_progress' %}
+                    🔵 In Progress
+                {% elif issue.status == 'resolved' %}
+                    🟢 Resolved
+                {% endif %}
+            </p>
+
+            <small>🕒 {{ issue.created_at }}</small>
+        </div>
+    {% empty %}
+        <p>No issues yet.</p>
+    {% endfor %}
+</div>
+{% endblock %}
